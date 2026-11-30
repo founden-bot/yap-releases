@@ -12,7 +12,7 @@ This repository hosts the Windows and Android installers of each release, plus p
 
 | Device | Requirements | Get it |
 |---|---|---|
-| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed and Apple notarized), or [on Setapp](https://go.setapp.com/stp1703?refAppID=2182&utm_medium=vendor_program&utm_source=O-mega+Enterprise+Inc&utm_content=github-readme) if you buy your Mac apps there |
+| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed and Apple notarized), or [on Setapp](https://go.setapp.com/stp1703?refAppID=2182&utm_medium=vendor_program&utm_source=O-mega+Enterprise+Inc&utm_content=github-readme&stc=yap-github-readme) if you buy your Mac apps there |
 | Windows | Windows 10 or 11, 64-bit (x64) | [Latest installer](https://yapapp.cc/api/desktop/download?platform=windows) |
 | Windows on Arm | Windows 11 on Snapdragon and other Arm64 PCs, native build | [Latest Arm64 installer](https://yapapp.cc/api/desktop/download?platform=windows&arch=arm64) |
 | Android | Android 10 or later | [Google Play](https://play.google.com/store/apps/details?id=cc.yapapp.android) or the [latest APK](https://yapapp.cc/api/desktop/download?platform=android) |
