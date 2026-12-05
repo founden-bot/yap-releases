@@ -12,8 +12,8 @@ This repository hosts the Windows and Android installers of each release, plus p
 
 | Device | Requirements | Get it |
 |---|---|---|
-| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed and Apple notarized), or [on Setapp](https://go.setapp.com/stp1703?refAppID=2182&utm_medium=vendor_program&utm_source=O-mega+Enterprise+Inc&utm_content=github-readme&stc=yap-github-readme) if you buy your Mac apps there |
-| Windows | Windows 10 or 11, 64-bit (x64) | [Latest installer](https://yapapp.cc/api/desktop/download?platform=windows) |
+| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed & Apple notarized), Homebrew (`brew tap founden-bot/tap && brew install --cask yap`), [Mac App Store](https://apps.apple.com/app/id6817714973), or [Setapp](https://go.setapp.com/stp1703?refAppID=2182&utm_medium=vendor_program&utm_source=O-mega+Enterprise+Inc&utm_content=github-readme&stc=yap-github-readme) |
+| Windows | Windows 10 or 11, 64-bit (x64) | [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP), [Latest installer](https://yapapp.cc/api/desktop/download?platform=windows), or Chocolatey (`choco install yap`) |
 | Windows on Arm | Windows 11 on Snapdragon and other Arm64 PCs, native build | [Latest Arm64 installer](https://yapapp.cc/api/desktop/download?platform=windows&arch=arm64) |
 | Android | Android 10 or later | [Google Play](https://play.google.com/store/apps/details?id=cc.yapapp.android) or the [latest APK](https://yapapp.cc/api/desktop/download?platform=android) |
 | iPhone | iOS 17 or later | [App Store](https://apps.apple.com/app/id6817714973) |
@@ -61,8 +61,8 @@ Yap's Mac and Windows apps recognize speech with NVIDIA's Parakeet TDT v3, run o
 
 ## Pricing
 
-- **3 free days** with a free account (just your email, no card).
-- Then a **10-day trial** with a card.
+- **5 minutes free try** before creating an account, then **3 free days** with a free account (just your email, no card).
+- Then a **10-day trial** with a card (USD 6.90/month or USD 69/year), or **pay once for a year (USD 69, no renewal)** at [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026).
 - Then **USD 6.90 a month or USD 69 a year**. One subscription covers your Mac, your Windows PCs and your phone. Cancel anytime.
 
 ## Guides
