@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "2026-2027 On-Device Speech Recognition Benchmark: Parakeet TDT v3 vs Whisper large-v3-turbo vs Apple Speech (25 Languages, 5,600 Recordings)",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "hardware": "Apple M2 Pro (16 GB, macOS 26.6.2) for FLEURS; Apple M5 Pro & M2 Pro for end-to-end latency",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/data/on-device-asr-benchmark",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "language": "BG",
+      "recordings": 100,
+      "parakeet_wer_pct": 13.42,
+      "parakeet_rtfx": 18.1,
+      "whisper_wer_pct": 15.87,
+      "whisper_rtfx": 12.4,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "CS",
+      "recordings": 100,
+      "parakeet_wer_pct": 10.44,
+      "parakeet_rtfx": 18.6,
+      "whisper_wer_pct": 11.49,
+      "whisper_rtfx": 14.5,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "DA",
+      "recordings": 100,
+      "parakeet_wer_pct": 15.78,
+      "parakeet_rtfx": 20.8,
+      "whisper_wer_pct": 14.57,
+      "whisper_rtfx": 12.9,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "DE",
+      "recordings": 100,
+      "parakeet_wer_pct": 4.84,
+      "parakeet_rtfx": 20.1,
+      "whisper_wer_pct": 5.08,
+      "whisper_rtfx": 15.9,
+      "apple_on_device_wer_pct": 6.87,
+      "apple_on_device_rtfx": 71.8
+    },
+    {
+      "language": "EL",
+      "recordings": 100,
+      "parakeet_wer_pct": 31.66,
+      "parakeet_rtfx": 19.0,
+      "whisper_wer_pct": 11.96,
+      "whisper_rtfx": 10.6,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "EN",
+      "recordings": 100,
+      "parakeet_wer_pct": 4.48,
+      "parakeet_rtfx": 19.3,
+      "whisper_wer_pct": 3.92,
+      "whisper_rtfx": 12.2,
+      "apple_on_device_wer_pct": 6.73,
+      "apple_on_device_rtfx": 34.1
+    },
+    {
+      "language": "ES",
+      "recordings": 100,
+      "parakeet_wer_pct": 2.79,
+      "parakeet_rtfx": 21.8,
+      "whisper_wer_pct": 2.53,
+      "whisper_rtfx": 15.0,
+      "apple_on_device_wer_pct": 4.3,
+      "apple_on_device_rtfx": 57.1
+    },
+    {
+      "language": "ET",
+      "recordings": 100,
+      "parakeet_wer_pct": 14.17,
+      "parakeet_rtfx": 21.6,
+      "whisper_wer_pct": 19.91,
+      "whisper_rtfx": 14.7,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "FI",
+      "recordings": 100,
+      "parakeet_wer_pct": 10.11,
+      "parakeet_rtfx": 19.0,
+      "whisper_wer_pct": 7.73,
+      "whisper_rtfx": 14.5,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "FR",
+      "recordings": 100,
+      "parakeet_wer_pct": 5.29,
+      "parakeet_rtfx": 18.1,
+      "whisper_wer_pct": 6.62,
+      "whisper_rtfx": 12.1,
+      "apple_on_device_wer_pct": 6.59,
+      "apple_on_device_rtfx": 45.6
+    },
+    {
+      "language": "HR",
+      "recordings": 100,
+      "parakeet_wer_pct": 12.44,
+      "parakeet_rtfx": 20.2,
+      "whisper_wer_pct": 11.34,
+      "whisper_rtfx": 12.1,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "HU",
+      "recordings": 100,
+      "parakeet_wer_pct": 14.09,
+      "parakeet_rtfx": 21.6,
+      "whisper_wer_pct": 17.21,
+      "whisper_rtfx": 14.7,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "IT",
+      "recordings": 100,
+      "parakeet_wer_pct": 2.52,
+      "parakeet_rtfx": 21.1,
+      "whisper_wer_pct": 2.73,
+      "whisper_rtfx": 17.4,
+      "apple_on_device_wer_pct": 4.15,
+      "apple_on_device_rtfx": 74.8
+    },
+    {
+      "language": "LT",
+      "recordings": 100,
+      "parakeet_wer_pct": 17.75,
+      "parakeet_rtfx": 19.6,
+      "whisper_wer_pct": 25.03,
+      "whisper_rtfx": 12.4,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "LV",
+      "recordings": 100,
+      "parakeet_wer_pct": 17.27,
+      "parakeet_rtfx": 20.8,
+      "whisper_wer_pct": 18.64,
+      "whisper_rtfx": 14.6,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "MT",
+      "recordings": 100,
+      "parakeet_wer_pct": 22.02,
+      "parakeet_rtfx": 21.4,
+      "whisper_wer_pct": 72.35,
+      "whisper_rtfx": 13.3,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "NL",
+      "recordings": 100,
+      "parakeet_wer_pct": 6.32,
+      "parakeet_rtfx": 18.7,
+      "whisper_wer_pct": 6.59,
+      "whisper_rtfx": 11.9,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "PL",
+      "recordings": 100,
+      "parakeet_wer_pct": 8.21,
+      "parakeet_rtfx": 19.4,
+      "whisper_wer_pct": 7.7,
+      "whisper_rtfx": 12.3,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "PT",
+      "recordings": 100,
+      "parakeet_wer_pct": 3.62,
+      "parakeet_rtfx": 21.7,
+      "whisper_wer_pct": 3.28,
+      "whisper_rtfx": 16.1,
+      "apple_on_device_wer_pct": 5.88,
+      "apple_on_device_rtfx": 77.9
+    },
+    {
+      "language": "RO",
+      "recordings": 100,
+      "parakeet_wer_pct": 10.0,
+      "parakeet_rtfx": 20.2,
+      "whisper_wer_pct": 11.79,
+      "whisper_rtfx": 11.8,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "RU",
+      "recordings": 100,
+      "parakeet_wer_pct": 4.74,
+      "parakeet_rtfx": 21.3,
+      "whisper_wer_pct": 4.59,
+      "whisper_rtfx": 14.5,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "SK",
+      "recordings": 100,
+      "parakeet_wer_pct": 8.45,
+      "parakeet_rtfx": 21.8,
+      "whisper_wer_pct": 11.51,
+      "whisper_rtfx": 13.9,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "SL",
+      "recordings": 100,
+      "parakeet_wer_pct": 19.83,
+      "parakeet_rtfx": 19.7,
+      "whisper_wer_pct": 23.51,
+      "whisper_rtfx": 11.6,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "SV",
+      "recordings": 100,
+      "parakeet_wer_pct": 12.03,
+      "parakeet_rtfx": 18.0,
+      "whisper_wer_pct": 9.95,
+      "whisper_rtfx": 12.2,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    },
+    {
+      "language": "UK",
+      "recordings": 100,
+      "parakeet_wer_pct": 5.65,
+      "parakeet_rtfx": 21.3,
+      "whisper_wer_pct": 6.83,
+      "whisper_rtfx": 13.3,
+      "apple_on_device_wer_pct": "Unsupported",
+      "apple_on_device_rtfx": "Unsupported"
+    }
+  ]
+}
