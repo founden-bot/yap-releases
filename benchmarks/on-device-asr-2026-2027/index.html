@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026-2027 On-Device Speech Recognition Benchmark (25 Languages, 5,600 Recordings) | Yap Open Benchmark</title>
+  <meta name="description" content="Measured FLEURS Word Error Rate, RTFx speed, and end-to-end dictation latency on Apple Silicon comparing Parakeet TDT 0.6B v3 (Yap), Whisper large-v3-turbo, and Apple Speech." />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2026-2027 On-Device Speech Recognition Benchmark (25 Languages, 5,600 Recordings)",
+  "description": "Measured FLEURS Word Error Rate, RTFx speed, and end-to-end dictation latency on Apple Silicon comparing Parakeet TDT 0.6B v3 (Yap), Whisper large-v3-turbo, and Apple Speech.",
+  "url": "https://founden-bot.github.io/yap-releases/benchmarks/on-device-asr-2026-2027/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "Yap (O-mega Enterprise Inc.)",
+    "url": "https://yapapp.cc"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://github.com/founden-bot/yap-releases/releases/download/benchmark-asr-2026-2027/yap-on-device-speech-latency-accuracy-2026-2027.pdf"
+    }
+  ]
+}</script>
+  <style>
+    :root { --primary: #4C82E8; --accent: #2E63D6; --bg: #F7F9FE; --ink: #020817; --slate: #475569; --border: #DCE6F9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Geist', -apple-system, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 20px 64px; }
+    .brand a { text-decoration: none; color: var(--ink); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 20px; display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+    h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.18; margin: 8px 0 12px; }
+    .sub { color: var(--slate); font-size: 16px; max-width: 780px; margin: 0 0 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid var(--border); background: #fff; color: var(--ink); }
+    .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; margin-bottom: 28px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #EFF4FD; font-weight: 600; font-size: 12.5px; white-space: nowrap; }
+    tr.hi { background: #E8F0FE; font-weight: 500; }
+    .cta { background: #fff; border: 1.5px solid var(--primary); border-radius: 14px; padding: 20px 24px; }
+    .cta h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; margin: 0 0 10px; }
+    .cta ul { margin: 0; padding-left: 18px; }
+    .cta li { margin: 6px 0; }
+    .cta a { color: var(--accent); font-weight: 600; }
+    footer { margin-top: 32px; font-size: 12.5px; color: var(--slate); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><a href="https://yapapp.cc"><svg width="28" height="28" viewBox="0 0 100 100" fill="none"><rect width="100" height="100" rx="26" fill="#4C82E8" fill-opacity="0.12"/><path d="M22 42L28 36H34V58L28 64H22V42ZM42 27L48 21H58V73L52 79H42V27ZM66 36L72 30H78V64L72 70H66V36Z" fill="#4C82E8"/></svg>Yap Open Research</a></div>
+    <div class="eyebrow">2026-2027 Open Benchmark &amp; Dataset (CC BY 4.0)</div>
+    <h1>2026-2027 On-Device Speech Recognition Benchmark (25 Languages, 5,600 Recordings)</h1>
+    <p class="sub">Measured FLEURS Word Error Rate, RTFx speed, and end-to-end dictation latency on Apple Silicon comparing Parakeet TDT 0.6B v3 (Yap), Whisper large-v3-turbo, and Apple Speech.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/founden-bot/yap-releases/releases/download/benchmark-asr-2026-2027/yap-on-device-speech-latency-accuracy-2026-2027.pdf">Download Full House-Styled PDF Report</a>
+      <a class="btn" href="on-device-asr-25-language-benchmark-2026-2027.csv">Download CSV</a>
+      <a class="btn" href="on-device-asr-25-language-benchmark-2026-2027.json">Download JSON</a>
+      <a class="btn" href="https://github.com/founden-bot/yap-releases">View Repository</a>
+    </div>
+    <div class="card"><table><thead><tr><th>Language</th><th>Recordings</th><th>Parakeet Wer Pct</th><th>Parakeet Rtfx</th><th>Whisper Wer Pct</th><th>Whisper Rtfx</th><th>Apple On Device Wer Pct</th><th>Apple On Device Rtfx</th></tr></thead><tbody><tr><td>BG</td><td>100</td><td>13.42</td><td>18.1</td><td>15.87</td><td>12.4</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>CS</td><td>100</td><td>10.44</td><td>18.6</td><td>11.49</td><td>14.5</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>DA</td><td>100</td><td>15.78</td><td>20.8</td><td>14.57</td><td>12.9</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>DE</td><td>100</td><td>4.84</td><td>20.1</td><td>5.08</td><td>15.9</td><td>6.87</td><td>71.8</td></tr>
+<tr><td>EL</td><td>100</td><td>31.66</td><td>19.0</td><td>11.96</td><td>10.6</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>EN</td><td>100</td><td>4.48</td><td>19.3</td><td>3.92</td><td>12.2</td><td>6.73</td><td>34.1</td></tr>
+<tr><td>ES</td><td>100</td><td>2.79</td><td>21.8</td><td>2.53</td><td>15.0</td><td>4.3</td><td>57.1</td></tr>
+<tr><td>ET</td><td>100</td><td>14.17</td><td>21.6</td><td>19.91</td><td>14.7</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>FI</td><td>100</td><td>10.11</td><td>19.0</td><td>7.73</td><td>14.5</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>FR</td><td>100</td><td>5.29</td><td>18.1</td><td>6.62</td><td>12.1</td><td>6.59</td><td>45.6</td></tr>
+<tr><td>HR</td><td>100</td><td>12.44</td><td>20.2</td><td>11.34</td><td>12.1</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>HU</td><td>100</td><td>14.09</td><td>21.6</td><td>17.21</td><td>14.7</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>IT</td><td>100</td><td>2.52</td><td>21.1</td><td>2.73</td><td>17.4</td><td>4.15</td><td>74.8</td></tr>
+<tr><td>LT</td><td>100</td><td>17.75</td><td>19.6</td><td>25.03</td><td>12.4</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>LV</td><td>100</td><td>17.27</td><td>20.8</td><td>18.64</td><td>14.6</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>MT</td><td>100</td><td>22.02</td><td>21.4</td><td>72.35</td><td>13.3</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>NL</td><td>100</td><td>6.32</td><td>18.7</td><td>6.59</td><td>11.9</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>PL</td><td>100</td><td>8.21</td><td>19.4</td><td>7.7</td><td>12.3</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>PT</td><td>100</td><td>3.62</td><td>21.7</td><td>3.28</td><td>16.1</td><td>5.88</td><td>77.9</td></tr>
+<tr><td>RO</td><td>100</td><td>10.0</td><td>20.2</td><td>11.79</td><td>11.8</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>RU</td><td>100</td><td>4.74</td><td>21.3</td><td>4.59</td><td>14.5</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>SK</td><td>100</td><td>8.45</td><td>21.8</td><td>11.51</td><td>13.9</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>SL</td><td>100</td><td>19.83</td><td>19.7</td><td>23.51</td><td>11.6</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>SV</td><td>100</td><td>12.03</td><td>18.0</td><td>9.95</td><td>12.2</td><td>Unsupported</td><td>Unsupported</td></tr>
+<tr><td>UK</td><td>100</td><td>5.65</td><td>21.3</td><td>6.83</td><td>13.3</td><td>Unsupported</td><td>Unsupported</td></tr>
+</tbody></table></div>
+    <div class="cta">
+      <h2>Try Yap On-Device Dictation &amp; Free Web Tools</h2>
+      <ul>
+        <li><a href="https://yapapp.cc/free-transcription-tools">Free Transcription Tools Compared &amp; Local Browser Audio-to-Text</a> (no account, stays on your device)</li>
+        <li><a href="https://yapapp.cc/online-dictation">Free Private Online Dictation</a> (browser speech recognition with zero server audio upload)</li>
+        <li><a href="https://yapapp.cc/pricing#prepaid">Yap Pro $69/year Pay-Once</a> (no subscription, Mac + Windows + iPhone + Android)</li>
+        <li><a href="https://yapapp.cc/teams#order">Yap Multi-Seat Offline Team Packs</a> ($55.20/seat for 3 to 24 seats, $48.30/seat for 25+, self-serve Stripe invoice &amp; instant licence codes)</li>
+      </ul>
+    </div>
+    <footer>Published by Yap (O-mega Enterprise Inc.) on 2026-12-13. Full research library at <a href="https://yapapp.cc/data">yapapp.cc/data</a>.</footer>
+  </div>
+</body>
+</html>
