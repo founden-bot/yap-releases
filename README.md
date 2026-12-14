@@ -34,7 +34,7 @@ Each link always points to the newest verified release. Older installers are att
 ## Private by design
 
 - Speech recognition runs on your device (NVIDIA Parakeet). Your audio is never uploaded.
-- After a one-time download of the speech model (about 0.7 GB on Windows and Android, 1.4 GB on a Mac), recognition works offline. The app checks your access online at least once every 24 hours.
+- After setup and the one-time speech model download, dictation runs on your device. The direct Mac and Windows downloads can work offline for up to 24 hours from their last successful access check while your plan, trial or free days are active. Buying Yap through Setapp uses your Setapp subscription with no separate Yap account.
 - Your dictation history stays on your device, where you can search, copy or delete it.
 
 ## Voice coding
@@ -51,9 +51,7 @@ How it compares with Claude Code's /voice, Wispr Flow, Aqua Voice, Codex, Gemini
 
 25 European languages, detected from each recording with no setting to change: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian.
 
-For 13 of them the computer's own dictation is missing or runs only in the cloud, so each has a page in its own language: [Bulgarian](https://yapapp.cc/languages/bulgarian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Croatian](https://yapapp.cc/languages/croatian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Czech](https://yapapp.cc/languages/czech?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Estonian](https://yapapp.cc/languages/estonian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Greek](https://yapapp.cc/languages/greek?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Hungarian](https://yapapp.cc/languages/hungarian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Latvian](https://yapapp.cc/languages/latvian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Lithuanian](https://yapapp.cc/languages/lithuanian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Polish](https://yapapp.cc/languages/polish?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Romanian](https://yapapp.cc/languages/romanian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Slovak](https://yapapp.cc/languages/slovak?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Slovenian](https://yapapp.cc/languages/slovenian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Ukrainian](https://yapapp.cc/languages/ukrainian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages).
-
-Pages for [German](https://yapapp.cc/languages/german?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [French](https://yapapp.cc/languages/french?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Spanish](https://yapapp.cc/languages/spanish?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Italian](https://yapapp.cc/languages/italian?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Portuguese](https://yapapp.cc/languages/portuguese?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Dutch](https://yapapp.cc/languages/dutch?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Swedish](https://yapapp.cc/languages/swedish?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages), [Finnish](https://yapapp.cc/languages/finnish?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages) cover dictation in each of those languages, with our measured accuracy in it. The free browser tools are also in German, French, Spanish, Italian and Portuguese, for example [Online-Diktat](https://yapapp.cc/online-dictation/german?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages) and [Audio in Text umwandeln](https://yapapp.cc/audio-to-text/german?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages).
+[Compare dictation language support](https://yapapp.cc/languages?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages) for Yap, Apple Dictation and Windows voice typing, with on-device availability and test results. The browser tools include [online dictation](https://yapapp.cc/online-dictation?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages) and [audio to text](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=languages).
 
 ## Accuracy
 
@@ -61,9 +59,9 @@ Yap's Mac and Windows apps recognize speech with NVIDIA's Parakeet TDT v3, run o
 
 ## Pricing
 
-- **A short free try** before creating an account, then **3 free days** with a free account (just your email, no card).
-- Then a **10-day trial** with a card (USD 6.90/month or USD 69/year), or **pay once for a year (USD 69, no renewal)** at [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026).
-- Then **USD 6.90 a month or USD 69 a year**. One subscription covers your Mac, your Windows PCs and your phone. Cancel anytime.
+- **Direct from yapapp.cc:** A short try, then 3 free days after you create an account with your email. Start a 10-day trial with a card before the first payment. After the trial, pay USD 6.90 a month or USD 69 a year. One direct plan covers Mac, Windows, iPhone and Android.
+- **Prepaid:** [Buy one year for USD 69](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026#prepaid), with no automatic renewal.
+- **Setapp:** The standalone Mac edition is sold separately by Setapp from USD 6.90 a month. The Apple editions also offer purchases through the App Store.
 
 ## Guides
 
@@ -83,7 +81,7 @@ An honest short answer, with Yap as one option among several:
 
 - **Start with what you have.** Apple Dictation on a Mac and iPhone, voice typing (Win+H, needs internet) and Voice Access (offline) on Windows 11, and Google Docs voice typing are free.
 - **Private, offline, in every app, with your own words:** Yap, Superwhisper with its local models, VoiceInk (Mac) and Handy (free, open source). Wispr Flow does not work offline: it transcribes in its cloud.
-- **AI that rewrites what you say:** Wispr Flow and Superwhisper Pro, both in the cloud.
+- **AI that rewrites what you say:** Wispr Flow uses the cloud. Superwhisper offers both cloud and on-device language models. Check the speech model and the rewriting model separately if you need both to run offline.
 - **Full control of the computer by voice, for people who cannot use a keyboard:** Voice Control (Mac), Voice Access (Windows 11), Dragon Professional 16 (Windows only) and Talon.
 - **Transcribing recordings rather than live dictation:** MacWhisper, or [Yap's free in-browser transcriber](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose).
 
@@ -93,8 +91,12 @@ The options for each kind of buyer, with prices and where each one sends your vo
 
 **Is Yap open source?** No. Yap is a paid app made by O-mega Enterprise, Inc. This repository only hosts installers and images.
 
-**Is there an Intel Mac or Linux version?** No. Yap runs on Apple silicon Macs, Windows 10 and 11 (x64 and Arm64), Android, and iPhone (iOS 17 or later).
+**Is there an Intel Mac or Linux version?** The desktop app runs on Apple silicon Macs, Windows 10 and 11 on x64, and Windows 11 on Arm64. There are also iPhone and Android editions.
 
 **Why does Windows say "Windows protected your PC"?** The Windows installer is not code-signed yet. Choose More info, then Run anyway. It installs for your account only, with no administrator rights, and keeps itself up to date with signed updates.
+
+**How can I check that dictation works offline?** Finish setup and download the speech model, then disconnect from the network and start a fresh dictation into a local document. Confirm that your words appear before reconnecting. On Windows 11, Voice Access can also dictate after you download a language pack. The Win+H voice typing tool requires internet.
+
+**Can I teach Yap names or technical terms?** Open Words on a supported edition and enter the term as you want it written. See [custom vocabulary availability](https://yapapp.cc/custom-vocabulary?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) for the editions that have Words. The list is stored on the device where you add it.
 
 **Where do I get help?** [yapapp.cc/support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026). Please do not open issues here for support.
