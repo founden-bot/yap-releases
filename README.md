@@ -61,27 +61,39 @@ Yap's Mac and Windows apps recognize speech with NVIDIA's Parakeet TDT v3, run o
 
 ## Pricing
 
-- **5 minutes free try** before creating an account, then **3 free days** with a free account (just your email, no card).
+- **A short free try** before creating an account, then **3 free days** with a free account (just your email, no card).
 - Then a **10-day trial** with a card (USD 6.90/month or USD 69/year), or **pay once for a year (USD 69, no renewal)** at [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026).
 - Then **USD 6.90 a month or USD 69 a year**. One subscription covers your Mac, your Windows PCs and your phone. Cancel anytime.
 
 ## Guides
 
 - [Dictation app for Windows 10 and 11](https://yapapp.cc/windows?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [dictation on Windows on Arm](https://yapapp.cc/windows-on-arm-dictation?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
-- [Voice to text on a Mac](https://yapapp.cc/voice-to-text-mac?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [how offline Mac dictation works](https://yapapp.cc/offline-dictation-mac?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
-- [Private voice coding](https://yapapp.cc/voice-coding?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [dictating into Claude Code](https://yapapp.cc/claude-code-dictation?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
+- [Voice to text on a Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
+- [Private voice coding](https://yapapp.cc/voice-coding?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
 - Free tools that run in your browser: [online dictation](https://yapapp.cc/online-dictation?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [audio to text with subtitles](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
 - Compared with [Wispr Flow](https://yapapp.cc/wispr-flow-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides), [Superwhisper](https://yapapp.cc/superwhisper-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides), [Aqua Voice](https://yapapp.cc/aqua-voice-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [Willow Voice](https://yapapp.cc/willow-voice-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
 - On phones: [Yap for Android](https://yapapp.cc/android?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) (works offline, in any app) and [Yap for iPhone](https://yapapp.cc/iphone?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
 - For your work: [lawyers](https://yapapp.cc/lawyers?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides), [therapists](https://yapapp.cc/therapists?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides), [writers](https://yapapp.cc/writers?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides), and for [dyslexia](https://yapapp.cc/dyslexia?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides) and [ADHD](https://yapapp.cc/adhd?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides)
-- [Parakeet v3 vs Whisper](https://yapapp.cc/parakeet-vs-whisper?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides): which on-device model to use, language by language
+- [Parakeet v3 vs Whisper](https://yapapp.cc/data/on-device-asr-benchmark?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides): which on-device model to use, language by language
 - [The dictation library](https://yapapp.cc/learn?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=guides): guides and answers on dictation and speech to text, every number linked to its source
+
+## Which dictation app should I use?
+
+An honest short answer, with Yap as one option among several:
+
+- **Start with what you have.** Apple Dictation on a Mac and iPhone, voice typing (Win+H, needs internet) and Voice Access (offline) on Windows 11, and Google Docs voice typing are free.
+- **Private, offline, in every app, with your own words:** Yap, Superwhisper with its local models, VoiceInk (Mac) and Handy (free, open source). Wispr Flow does not work offline: it transcribes in its cloud.
+- **AI that rewrites what you say:** Wispr Flow and Superwhisper Pro, both in the cloud.
+- **Full control of the computer by voice, for people who cannot use a keyboard:** Voice Control (Mac), Voice Access (Windows 11), Dragon Professional 16 (Windows only) and Talon.
+- **Transcribing recordings rather than live dictation:** MacWhisper, or [Yap's free in-browser transcriber](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose).
+
+The options for each kind of buyer, with prices and where each one sends your voice: [Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [Windows](https://yapapp.cc/windows?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [doctors](https://yapapp.cc/doctors?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [therapists](https://yapapp.cc/therapists?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [lawyers](https://yapapp.cc/lawyers?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [writers](https://yapapp.cc/writers?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [dyslexia](https://yapapp.cc/dyslexia?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [RSI and hand pain](https://yapapp.cc/rsi?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [teams and workplace accommodations](https://yapapp.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [voice coding](https://yapapp.cc/voice-coding?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), and switching from [Dragon](https://yapapp.cc/dragon-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [Wispr Flow](https://yapapp.cc/wispr-flow-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose), [Superwhisper](https://yapapp.cc/superwhisper-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose) or [MacWhisper](https://yapapp.cc/macwhisper-alternative?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026&utm_content=choose).
 
 ## Questions
 
 **Is Yap open source?** No. Yap is a paid app made by O-mega Enterprise, Inc. This repository only hosts installers and images.
 
-**Is there an Intel Mac or Linux version?** No. Yap runs on Apple silicon Macs, Windows 10 and 11 (x64 and Arm64), Android, and iPhone (beta).
+**Is there an Intel Mac or Linux version?** No. Yap runs on Apple silicon Macs, Windows 10 and 11 (x64 and Arm64), Android, and iPhone (iOS 17 or later).
 
 **Why does Windows say "Windows protected your PC"?** The Windows installer is not code-signed yet. Choose More info, then Run anyway. It installs for your account only, with no administrator rights, and keeps itself up to date with signed updates.
 
