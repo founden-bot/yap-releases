@@ -12,7 +12,7 @@ This repository hosts the Windows and Android installers of each release, plus p
 
 | Device | Requirements | Get it |
 |---|---|---|
-| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed & Apple notarized), Homebrew (`brew tap founden-bot/tap && brew trust --cask founden-bot/tap/yap && brew install --cask founden-bot/tap/yap`), [Mac App Store](https://apps.apple.com/app/id6817714973), or [Setapp](https://go.setapp.com/stp1703?refAppID=2182&utm_medium=vendor_program&utm_source=O-mega+Enterprise+Inc&utm_content=github-readme&stc=yap-github-readme) |
+| Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed & Apple notarized), Homebrew (`brew tap founden-bot/tap && brew trust --cask founden-bot/tap/yap && brew install --cask founden-bot/tap/yap`), [Mac App Store](https://apps.apple.com/app/id6817714973), or [Setapp](https://setapp.com/apps/yap) |
 | Windows | Windows 10 or 11, 64-bit (x64) | [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP), [Latest installer](https://yapapp.cc/api/desktop/download?platform=windows), or Chocolatey (`choco install yap`) |
 | Windows on Arm | Windows 11 on Snapdragon and other Arm64 PCs, native build | [Latest Arm64 installer](https://yapapp.cc/api/desktop/download?platform=windows&arch=arm64) |
 | Android | Android 10 or later | [Google Play](https://play.google.com/store/apps/details?id=cc.yapapp.android) or the [latest APK](https://yapapp.cc/api/desktop/download?platform=android) |
@@ -59,8 +59,9 @@ Yap's Mac and Windows apps recognize speech with NVIDIA's Parakeet TDT v3, run o
 
 ## Pricing
 
-- **Direct from yapapp.cc:** A short try, then 3 free days after you create an account with your email. Start a 10-day trial with a card before the first payment. After the trial, pay USD 6.90 a month or USD 69 a year. One direct plan covers Mac, Windows, iPhone and Android.
-- **Prepaid:** [Buy one year for USD 69](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026#prepaid), with no automatic renewal.
+- **Direct from yapapp.cc:** A short try, then 3 free days after you create an account with your email. Start a 10-day trial with a card before the first payment. After the trial, pay USD 6.90 a month or USD 69 a year (New Year 2027 offer: USD 49 for the first year through January 7, applied automatically at checkout). One direct plan covers Mac, Windows, iPhone and Android.
+- **Pay once (no subscription):** [Own Lifetime Yap Pro](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026#prepaid) (USD 99 launch price through January 7, regular USD 129 once, instant activation across Mac, Windows, iPhone and Android) or [buy a 1-year prepaid pass for USD 69](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026#prepaid) with no automatic renewal.
+- **2027 guide & machine-readable dossier:** [Best offline dictation apps for 2027](https://yapapp.cc/blog/best-offline-dictation-apps-2027) · [Full specs & benchmarks (llms-full.txt)](https://yapapp.cc/llms-full.txt).
 - **Setapp:** The standalone Mac edition is sold separately by Setapp from USD 6.90 a month. The Apple editions also offer purchases through the App Store.
 
 ## Guides
