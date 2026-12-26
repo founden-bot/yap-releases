@@ -112,3 +112,8 @@ The options for each kind of buyer, with prices and where each one sends your vo
 - **Official MCP Registry (`cc.yapapp/yap` v1.1.0) & VS Code / Cursor VSIX:** [founden-bot/yap-mcp](https://github.com/founden-bot/yap-mcp) (`yap.mcpb` for Claude Desktop, `yap-mcp-1.1.0.vsix` for VS Code/Cursor/Windsurf, Claude Code plugin skill `sync-codebase-words`).
 - **Mac Launchers & Accessibility Automation:** [Raycast Store (`yap-dictation`)](https://raycast.com/yapapp/yap-dictation) · [Alfred v1.1.0 Workflow](https://github.com/founden-bot/alfred-yap-dictation) · [Hammerspoon `YapDictation.spoon`, PopClip Extension, Neovim `lazy.nvim` & 1-Command Words CLI (`offline-voice-coding-kit` v1.2.0)](https://github.com/founden-bot/offline-voice-coding-kit/releases/tag/v1.2.0).
 - **Writers & Knowledge Apps:** [Obsidian Community Plugin](https://github.com/founden-bot/yap-obsidian) · [SiYuan Bazaar Plugin](https://github.com/founden-bot/yap-siyuan) · [Zotero 7-10 Plugin](https://github.com/founden-bot/yap-zotero) · [Logseq Plugin](https://github.com/founden-bot/yap-logseq) · [JetBrains Marketplace Plugin](https://plugins.jetbrains.com/plugin/36505-yap-private-voice-coding).
+
+## Real Product Walkthrough Demos (Recorded on Apple Silicon Mac)
+
+- **[Watch Demo 1 (57s MP4): Offline Voice Coding, Live Local Browser Transcription & 3-Year Savings Calculator](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)**
+- **[Watch Demo 2 (60s MP4): Private Offline Dictation for Writers, Clinicians, HIPAA/GDPR Teams & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)**
