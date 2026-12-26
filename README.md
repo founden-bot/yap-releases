@@ -2,7 +2,7 @@
 
 Hold a shortcut, speak, and let go. Yap turns your speech into clean, punctuated text and types it into the app you are using: email, documents, chat, browsers, terminals and coding agents. Speech recognition runs on your own device, so your recordings are not uploaded.
 
-**[Download Yap](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026)** · [Website](https://yapapp.cc/?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) · [Pricing](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) · [Support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026)
+**[Download Yap](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)** · **[Try Offline Browser Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=demo)** · **[3-Year Savings Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=calculator)** · [Role Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=playbooks) · [Own Lifetime ($99 once)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=lifetime#prepaid) · [Support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)
 
 ![Yap dictating into an app on a Mac](press/yap-mac-dictate-anywhere.png)
 
@@ -28,6 +28,9 @@ Each link always points to the newest verified release. Older installers are att
 - Yap adds punctuation and capitals and removes filler words such as "um" and "uh".
 - It types where your cursor is, including terminals and coding agents such as Claude Code. It never types into password fields.
 - Press Esc to stop a recording and keep it in History instead of typing it.
+- **Words (custom vocabulary, v0.7.89+):** teach Yap project names, API symbols, medical terms, or colleague names locally (`custom-words.json`).
+- **Long record (v0.7.92+):** record meetings, lectures, or interviews up to 4 hours locally with zero audio upload.
+- **Try the engine first with zero install:** drop any audio clip into [yapapp.cc/audio-to-text](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=demo) right in your browser, or run your 3-year cost comparison in the [Dictation Speed & Savings Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=calculator).
 
 ![Yap's dictation history on a Mac](press/yap-mac-history.png)
 
