@@ -106,3 +106,9 @@ The options for each kind of buyer, with prices and where each one sends your vo
 **Can I teach Yap names or technical terms?** Open Words on a supported edition and enter the term as you want it written. See [custom vocabulary availability](https://yapapp.cc/custom-vocabulary?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) for the editions that have Words. The list is stored on the device where you add it.
 
 **Where do I get help?** [yapapp.cc/support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026). Please do not open issues here for support.
+
+## Open-Source Integrations & Editor Plugins (100% Local)
+
+- **Official MCP Registry (`cc.yapapp/yap` v1.1.0) & VS Code / Cursor VSIX:** [founden-bot/yap-mcp](https://github.com/founden-bot/yap-mcp) (`yap.mcpb` for Claude Desktop, `yap-mcp-1.1.0.vsix` for VS Code/Cursor/Windsurf, Claude Code plugin skill `sync-codebase-words`).
+- **Mac Launchers & Accessibility Automation:** [Raycast Store (`yap-dictation`)](https://raycast.com/yapapp/yap-dictation) · [Alfred v1.1.0 Workflow](https://github.com/founden-bot/alfred-yap-dictation) · [Hammerspoon `YapDictation.spoon`, PopClip Extension, Neovim `lazy.nvim` & 1-Command Words CLI (`offline-voice-coding-kit` v1.2.0)](https://github.com/founden-bot/offline-voice-coding-kit/releases/tag/v1.2.0).
+- **Writers & Knowledge Apps:** [Obsidian Community Plugin](https://github.com/founden-bot/yap-obsidian) · [SiYuan Bazaar Plugin](https://github.com/founden-bot/yap-siyuan) · [Zotero 7-10 Plugin](https://github.com/founden-bot/yap-zotero) · [Logseq Plugin](https://github.com/founden-bot/yap-logseq) · [JetBrains Marketplace Plugin](https://plugins.jetbrains.com/plugin/36505-yap-private-voice-coding).
