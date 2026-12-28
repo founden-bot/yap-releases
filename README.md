@@ -10,6 +10,23 @@ Hold a key, speak, and let go. Yap types what you said, with punctuation, into t
 
 This repository hosts the Windows and Android installers of each release, plus press images. Yap is a commercial app, not open source.
 
+## Confidential & Privacy-Bound Practices (Airplane Mode & Zero-Cloud Proof)
+
+Built for clinicians, therapists, lawyers, journalists, academic researchers, and CPAs who cannot upload client audio to cloud transcription services or hybrid cloud LLM rewriters:
+
+- **Live Browser Local FileTranscriber + 30-Second Airplane Mode Proof:** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=privacy-hub-dec2026) (first 60 minutes per file free, speaker names, `.docx`/`.txt`/`.srt`/`.vtt` exports, zero audio bytes uploaded, zero cloud LLM cleanup). Verify by opening DevTools Network (`Fetch/XHR`) or switching Wi-Fi off after the local model loads.
+- **Printable IT & Compliance Procurement One-Pagers (HIPAA / GDPR / ABA Rule 1.6 / IRB / Source Protection / IRC 7216):**
+  - [Medical & Clinics](/procurement/medical) -> https://yapapp.cc/procurement/medical
+  - [Therapists & Psychologists](/procurement/therapy) -> https://yapapp.cc/procurement/therapy
+  - [Lawyers & Law Firms](/procurement/legal) -> https://yapapp.cc/procurement/legal
+  - [Journalists & Newsrooms](/procurement/journalism) -> https://yapapp.cc/procurement/journalism
+  - [Academic & IRB Researchers](/procurement/research) -> https://yapapp.cc/procurement/research
+  - [CPAs & Tax Practices](/procurement/accounting) -> https://yapapp.cc/procurement/accounting
+  - [Engineering & InfoSec](/procurement/engineering) -> https://yapapp.cc/procurement/engineering
+- **Direct Self-Serve Solo & Multi-Seat Practice Licensing (Stripe, Instant VAT/EIN Invoice):** Solo Lifetime ($99 until Jan 7, 2027; $129 regular), Annual ($49 1st yr / $69/yr with 10-day trial), One-Month Pass ($9 once), or **Team Lifetime Bundles** (3 seats $267, 5 seats $395, 10 seats $690 paid once with transferable `YAP-XXXX` codes and 30-day refunds on unused seats) at [yapapp.cc/offline-transcription#buy](https://yapapp.cc/offline-transcription#buy) and [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime).
+- **Zero-Server Mac Editions:** The Mac App Store edition makes no account or licence calls to our servers, and the Setapp edition sends our servers nothing at all.
+- **Machine-Readable Compliance & Benchmark Dossiers:** [Zero-Cloud Proof (.md)](https://yapapp.cc/resources/offline-transcription-zero-cloud-proof.md) · [llms.txt](https://yapapp.cc/llms.txt) · [llms-full.txt](https://yapapp.cc/llms-full.txt)
+
 ## Download
 
 | Device | Requirements | Get it |
