@@ -1,5 +1,8 @@
 # Yap: offline dictation app for Mac, Windows, iPhone and Android
 
+**Languages:** [English](README.md) · [Deutsch (DACH / DSGVO)](README.de.md) · [Português (Brasil & Portugal / LGPD)](README.pt-BR.md)
+
+
 Hold a key, speak, and let go. Yap types what you said, with punctuation, into the app you are using: email, documents, chat, browsers, terminals and coding agents. On Mac and Windows the speech is recognized by NVIDIA Parakeet TDT v3 running on your own computer, so it works with Wi-Fi off and your recordings are not uploaded. No AI rewrites your sentences.
 
 **Price:** buy it once for $129 ($99 until January 7, 2027), or pay $6.90 a month or $69 a year. One plan covers Mac, Windows, iPhone and Android. You can dictate for a few minutes before making an account, then use it free for three days with your email and no card.
