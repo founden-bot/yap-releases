@@ -4,7 +4,7 @@ Hold a key, speak, and let go. Yap types what you said, with punctuation, into t
 
 **Price:** buy it once for $129 ($99 until January 7, 2027), or pay $6.90 a month or $69 a year. One plan covers Mac, Windows, iPhone and Android. You can dictate for a few minutes before making an account, then use it free for three days with your email and no card.
 
-**[Download Yap](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)** · **[Try Offline Browser Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=demo)** · **[3-Year Savings Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=calculator)** · [Role Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=playbooks) · **[Buy for life ($99 until January 7, then $129)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=lifetime#prepaid)** · [Support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)
+**[Download Yap](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)** · **[Verify Privacy & Workflow](https://yapapp.cc/verify?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=verify)** · **[Try Offline Browser Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=demo)** · **[3-Year Savings Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=calculator)** · [Role Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=playbooks) · **[Buy for life ($99 until January 7, then $129)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=lifetime#prepaid)** · [Support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)
 
 ![Yap dictating into an app on a Mac](press/yap-mac-dictate-anywhere.png)
 
@@ -37,6 +37,8 @@ Each link always points to the newest verified release. Older installers are att
 ![Yap's dictation history on a Mac](press/yap-mac-history.png)
 
 ## Private by design
+
+- **Verify before downloading:** Check your exact role (clinician/HIPAA, lawyer/ABA Rule 1.6, CPA/IRC 7216, developer/NDA, IT/DPO), OS, network rules, outbound host allowlist, SHA-256 commands, and live in-browser zero-upload proof at [yapapp.cc/verify](https://yapapp.cc/verify?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=privacy).
 
 - Speech recognition runs on your device (NVIDIA Parakeet). Your audio is never uploaded.
 - After setup and the one-time speech model download, dictation runs on your device. The direct Mac and Windows downloads can work offline for up to 24 hours from their last successful access check while your plan, trial or free days are active. Buying Yap through Setapp uses your Setapp subscription with no separate Yap account.
