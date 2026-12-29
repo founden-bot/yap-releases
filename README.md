@@ -29,13 +29,13 @@ Built for clinicians, therapists, lawyers, journalists, academic researchers, an
 
 - [Transcribe a non-sensitive meeting clip in your browser](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=mac_offline_test&utm_content=yap-releases) before installing. The browser and Mac app use different speech models. See the [privacy guide](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=privacy-hub-dec2026).
 - **Printable IT & Compliance Procurement One-Pagers (HIPAA / GDPR / ABA Rule 1.6 / IRB / Source Protection / IRC 7216):**
-  - [Medical & Clinics](/procurement/medical) -> https://yapapp.cc/procurement/medical
-  - [Therapists & Psychologists](/procurement/therapy) -> https://yapapp.cc/procurement/therapy
-  - [Lawyers & Law Firms](/procurement/legal) -> https://yapapp.cc/procurement/legal
-  - [Journalists & Newsrooms](/procurement/journalism) -> https://yapapp.cc/procurement/journalism
-  - [Academic & IRB Researchers](/procurement/research) -> https://yapapp.cc/procurement/research
-  - [CPAs & Tax Practices](/procurement/accounting) -> https://yapapp.cc/procurement/accounting
-  - [Engineering & InfoSec](/procurement/engineering) -> https://yapapp.cc/procurement/engineering
+  - [Medical & Clinics](https://yapapp.cc/procurement/medical?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-medical)
+  - [Therapists & Psychologists](https://yapapp.cc/procurement/therapy?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-therapy)
+  - [Lawyers & Law Firms](https://yapapp.cc/procurement/legal?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-legal)
+  - [Journalists & Newsrooms](https://yapapp.cc/procurement/journalism?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-journalism)
+  - [Academic & IRB Researchers](https://yapapp.cc/procurement/research?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-research)
+  - [CPAs & Tax Practices](https://yapapp.cc/procurement/accounting?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-accounting)
+  - [Engineering & InfoSec](https://yapapp.cc/procurement/engineering?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=kit-engineering)
 - **Direct Self-Serve Solo & Multi-Seat Practice Licensing (Stripe, Instant VAT/EIN Invoice):** Solo Lifetime ($99 until Jan 7, 2027; $129 regular), Annual ($49 1st yr / $69/yr with 10-day trial), One-Month Pass ($9 once), or **Team Lifetime Bundles** (3 seats $267, 5 seats $395, 10 seats $690 paid once with transferable `YAP-XXXX` codes and 30-day refunds on unused seats) at [yapapp.cc/offline-transcription#buy](https://yapapp.cc/offline-transcription#buy) and [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime).
 - **Zero-Server Mac Editions:** The Mac App Store edition makes no account or licence calls to our servers, and the Setapp edition sends our servers nothing at all.
 - **Machine-Readable Compliance & Benchmark Dossiers:** [Zero-Cloud Proof (.md)](https://yapapp.cc/resources/offline-transcription-zero-cloud-proof.md) · [llms.txt](https://yapapp.cc/llms.txt) · [llms-full.txt](https://yapapp.cc/llms-full.txt)
@@ -47,10 +47,20 @@ Built for clinicians, therapists, lawyers, journalists, academic researchers, an
 | Mac | Apple silicon (M1 or later), macOS 13 or later | [Download for Mac](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026) (Developer ID signed & Apple notarized), Homebrew (`brew tap founden-bot/tap && brew trust --cask founden-bot/tap/yap && brew install --cask founden-bot/tap/yap`), [Mac App Store](https://apps.apple.com/app/id6817714973), or [Setapp](https://setapp.com/apps/yap) |
 | Windows | Windows 10 or 11, 64-bit (x64) | [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP), [Latest installer](https://yapapp.cc/api/desktop/download?platform=windows), or Chocolatey (`choco install yap`) |
 | Windows on Arm | Windows 11 on Snapdragon and other Arm64 PCs, native build | [Latest Arm64 installer](https://yapapp.cc/api/desktop/download?platform=windows&arch=arm64) |
-| Android | Android 10 or later | [Google Play](https://play.google.com/store/apps/details?id=cc.yapapp.android) or the [latest APK](https://yapapp.cc/api/desktop/download?platform=android) |
+| Android | Android 10 or later, at least 3 GB of memory | [Google Play](https://play.google.com/store/apps/details?id=cc.yapapp.android) or the [latest APK](https://yapapp.cc/api/desktop/download?platform=android) |
 | iPhone | iOS 17 or later | [App Store](https://apps.apple.com/app/id6817714973) |
 
 Each link always points to the newest verified release. Older installers are attached to the [releases](https://github.com/founden-bot/yap-releases/releases), with SHA-256 checksums in each release's notes. Setup steps for every device: [yapapp.cc/download](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-oct2026).
+
+### Test Windows dictation in Notepad
+
+Open [Yap for Windows](https://yapapp.cc/windows?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=yap-releases) and choose the Microsoft Store for a signed install. If you use the direct installer, choose x64 or Arm64 for your PC. Keep the app open and online for the initial speech download (about 0.7 GB). At “Your first sentence”, hold Ctrl + Win, speak, then release both keys.
+
+On December 29, 2026, we checked the public x64 installer (0.7.94) on a fresh Windows machine. After setup, we restored the original app files and blocked outbound connections for Yap and its helpers in Windows Firewall. A synthetic microphone dictated “Please review the contract and check the invoice before Friday.” into Notepad. We checked the full text, including punctuation. [Run and output](https://github.com/founden-bot/yap-checks/actions/runs/52420245889) · [Test code](https://github.com/founden-bot/yap-checks/blob/1fff986db772b73acd64b6ba230d0c38417cdb96/check.ps1)
+
+To repeat the check yourself, disconnect Wi-Fi and Ethernet and try a fictional note in a blank Notepad window. On [Android with Google Play](https://yapapp.cc/android?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=yap-releases), finish the speech download, turn off Wi-Fi and mobile data, then tap the microphone, speak and tap the check mark during setup.
+
+The automated test covers the Windows download only. An editor can still sync the text later. Setup and licence checks require a connection. [Compare Pro and Lifetime for Windows and Android](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=yap-releases#prepaid).
 
 ## How it works
 
