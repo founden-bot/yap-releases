@@ -13,6 +13,12 @@ Hold a key, speak, and let go. Yap types what you said, with punctuation, into t
 
 This repository hosts the Windows and Android installers of each release, plus press images. Yap is a commercial app, not open source.
 
+## Try a sentence before switching
+
+[Run the English browser test](https://yapapp.cc/offline-test?utm_source=github&utm_medium=readme&utm_campaign=mac_offline_test&utm_content=releases-clip). Load the model, disconnect Wi-Fi and Ethernet, then say a new sentence or choose a short clip. Check what it heard before reconnecting. The desktop app uses a different model, so repeat the test in your editor after installing.
+
+Moving from Dragon? [Preview a Dragon TXT word list](https://yapapp.cc/switch?from=dragon&utm_source=github&utm_medium=readme&utm_campaign=dragon_switch&utm_content=releases#word-list) with the sample first. Check uncommon names and spellings before you export. Voice commands and your trained speech profile stay in Dragon.
+
 ## Switching from a dictation or meeting subscription on Mac
 
 If you use Wispr Flow for typing, try dictating a name, a date and a correction into Notes with the network off. Check whether you need rewriting. If you use Otter or Granola, test a meeting first with everyone’s permission. The Mac app records the microphone. It misses the other side of a call in headphones and gives you a transcript without meeting summaries.
