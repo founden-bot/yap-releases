@@ -3,9 +3,9 @@
 **Languages:** [English](README.md) · [Deutsch (DACH / DSGVO)](README.de.md) · [Português (Brasil & Portugal / LGPD)](README.pt-BR.md)
 
 
-Hold a key, speak, and let go. Yap types what you said, with punctuation, into the app you are using: email, documents, chat, browsers, terminals and coding agents. On Mac and Windows the speech is recognized by NVIDIA Parakeet TDT v3 running on your own computer, so it works with Wi-Fi off and your recordings are not uploaded. No AI rewrites your sentences.
+Hold a key, speak, and let go. Yap types what you said, with punctuation, into the app you are using: email, documents, chat, browsers, terminals and coding agents. The speech model runs on your computer. Once setup finishes you can turn off Wi-Fi and dictate without uploading recordings. No AI rewrites your sentences.
 
-**Price:** buy it once for $129 ($99 until January 7, 2027), or pay $6.90 a month or $69 a year. One plan covers Mac, Windows, iPhone and Android. You can dictate for a few minutes before making an account, then use it free for three days with your email and no card.
+**Price:** buy it once for $129 ($99 until January 7, 2027), or pay $6.90 a month or $69 a year. One plan covers Mac, Windows, iPhone and Android. You can dictate for two minutes before making an account, then use it free for three days with your email and no card.
 
 **[Download Yap](https://yapapp.cc/download?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)** · **[Verify Privacy & Workflow](https://yapapp.cc/verify?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=verify)** · **[Try Offline Browser Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=demo)** · **[3-Year Savings Calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=calculator)** · [Role Playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=playbooks) · **[Buy for life ($99 until January 7, then $129)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=lifetime#prepaid)** · [Support](https://yapapp.cc/support?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026)
 
@@ -13,11 +13,21 @@ Hold a key, speak, and let go. Yap types what you said, with punctuation, into t
 
 This repository hosts the Windows and Android installers of each release, plus press images. Yap is a commercial app, not open source.
 
+## Switching from a dictation or meeting subscription on Mac
+
+If you use Wispr Flow for typing, try dictating a name, a date and a correction into Notes with the network off. Check whether you need rewriting. If you use Otter or Granola, test a meeting first with everyone’s permission. The Mac app records the microphone. It misses the other side of a call in headphones and gives you a transcript without meeting summaries.
+
+[Get the Apple Silicon download or buy the one-time licence](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac_offline_test&utm_content=yap-releases). Open the app, finish setup, click in Notes, hold Fn while speaking and let go to type.
+
+### Testing the Mac download with networking blocked
+
+On 2026-12-28 we checked the signature and checksum of version 0.7.95, loaded its speech model and restarted the recognizer in a process with networking denied. A web request that worked before the block failed inside it. The recognizer transcribed a synthetic voice saying “We moved the planning meeting to Friday morning.” This checks the speech engine only. Setup, licensing and updates still use the internet. [Read the test code](https://github.com/founden-bot/yap-checks/blob/02e258ebdf72db2328ce578bc82cfef6e6321951/engine.mjs) or [check the run](https://github.com/founden-bot/yap-checks/actions/runs/52412313586).
+
 ## Confidential & Privacy-Bound Practices (Airplane Mode & Zero-Cloud Proof)
 
 Built for clinicians, therapists, lawyers, journalists, academic researchers, and CPAs who cannot upload client audio to cloud transcription services or hybrid cloud LLM rewriters:
 
-- **Live Browser Local FileTranscriber + 30-Second Airplane Mode Proof:** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=privacy-hub-dec2026) (first 60 minutes per file free, speaker names, `.docx`/`.txt`/`.srt`/`.vtt` exports, zero audio bytes uploaded, zero cloud LLM cleanup). Verify by opening DevTools Network (`Fetch/XHR`) or switching Wi-Fi off after the local model loads.
+- [Transcribe a non-sensitive meeting clip in your browser](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=mac_offline_test&utm_content=yap-releases) before installing. The browser and Mac app use different speech models. See the [privacy guide](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=privacy-hub-dec2026).
 - **Printable IT & Compliance Procurement One-Pagers (HIPAA / GDPR / ABA Rule 1.6 / IRB / Source Protection / IRC 7216):**
   - [Medical & Clinics](/procurement/medical) -> https://yapapp.cc/procurement/medical
   - [Therapists & Psychologists](/procurement/therapy) -> https://yapapp.cc/procurement/therapy
@@ -58,7 +68,7 @@ Each link always points to the newest verified release. Older installers are att
 
 ## Private by design
 
-- **Verify before downloading:** Check your exact role (clinician/HIPAA, lawyer/ABA Rule 1.6, CPA/IRC 7216, developer/NDA, IT/DPO), OS, network rules, outbound host allowlist, SHA-256 commands, and live in-browser zero-upload proof at [yapapp.cc/verify](https://yapapp.cc/verify?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=privacy).
+- **Verify before downloading:** Check your exact role (clinician/HIPAA, lawyer/ABA Rule 1.6, CPA/IRC 7216, developer/NDA, IT/DPO), OS, network rules, outbound host allowlist, SHA-256 commands, and browser connection details at [yapapp.cc/verify](https://yapapp.cc/verify?utm_source=github&utm_medium=readme&utm_campaign=github-readme-dec2026&utm_content=privacy).
 
 - Speech recognition runs on your device (NVIDIA Parakeet). Your audio is never uploaded.
 - After setup and the one-time speech model download, dictation runs on your device. The direct Mac and Windows downloads can work offline for up to 24 hours from their last successful access check while your plan, trial or free days are active. Buying Yap through Setapp uses your Setapp subscription with no separate Yap account.
